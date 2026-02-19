@@ -4,6 +4,8 @@
         {{ estudiante.nombre }} - {{ estudiante.edad }} años
       </li> -->
 
+      <h1>HOLA MUNDO</h1>
+
     <article v-for="estudiante in coleccionEstudiante" :key="estudiante.id">
        
        <div class="mayor" v-if="estudiante.edad > 17" v-show="estudiante.sexo == 'F'">
